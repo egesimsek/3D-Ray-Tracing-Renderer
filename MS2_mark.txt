@@ -1,0 +1,56 @@
+--------------------------------------------------------------------------------
+START
+--------------------------------------------------------------------------------
+Check script failed. Marking on 0%-100%
+Reason: Not a PPM P3 file!
+--------------------------------------------------------------------------------
+Marking 'MS2'...
+Searching for test cases for: MS2
+7 test cases found for 'MS2' in '~/markcases'
+'assg_MS2' compiled successfully.
+
+Testing using '~/markcases/13_input.txt'...
+Not a PPM P3 file!
+Retrying to try to account for environment differences
+Not a PPM P3 file!
+Error: output is incorrect:
+
+Testing using '~/markcases/12_input.txt'...
+Not a PPM P3 file!
+Retrying to try to account for environment differences
+Not a PPM P3 file!
+Error: output is incorrect:
+
+Testing using '~/markcases/11_input.txt'...
+Not a PPM P3 file!
+Retrying to try to account for environment differences
+Not a PPM P3 file!
+Error: output is incorrect:
+
+Testing using '~/markcases/17_input.txt'...
+Not a PPM P3 file!
+Retrying to try to account for environment differences
+Not a PPM P3 file!
+Error: output is incorrect:
+
+Testing using '~/markcases/16_input.txt'...
+Not a PPM P3 file!
+Retrying to try to account for environment differences
+Not a PPM P3 file!
+Error: output is incorrect:
+
+Testing using '~/markcases/15_input.txt'...
+Not a PPM P3 file!
+Retrying to try to account for environment differences
+Not a PPM P3 file!
+Error: output is incorrect:
+
+Testing using '~/markcases/14_input.txt'...
+Not a PPM P3 file!
+Retrying to try to account for environment differences
+Not a PPM P3 file!
+Error: output is incorrect:
+--------------------------------------------------------------------------------
+END: Final grade: 0/10 = 0%
+--------------------------------------------------------------------------------
+
